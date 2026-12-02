@@ -5,8 +5,8 @@
 | **Procedure** | **2026/0138 (COD)** — EU Ordinary Legislative Procedure · [Oeil procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD)) |
 | **Proposal** | **COM(2026) 502 final** (3 June 2026) + SWD(2026) 502 (impact assessment) + SWD(2026) 503 (summary) — [digest](docs/commission-proposal.md) · [base-text extracts](extracts/commission/) · [register](sources/README.md) · [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502) |
 | **Legal bases** | Articles 114 and 173(3) TFEU |
-| **OLP stage** | 1st reading — **proposal tabled**; Council in working-party examination (Telecom WP; deliberations 16 Jun and 7 Jul 2026), Parliament at pre-referral (referral pending; now flagged for the **joint committee procedure**, EP Rule 59 — committees and rapporteurs not yet named; ITRE shadow rapporteur named); **no general approach, no trilogue** |
-| **Latest text** | The Commission proposal itself — **COM(2026) 502 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
+| **OLP stage** | 1st reading — proposal tabled; **Council has drafted its first full compromise text** (Irish Presidency; Pillar 3 presented 10 Nov, Pillars 1–2 + general/final provisions 24 Nov 2026 in WP Telecom), with a **progress report taken note of at the TTE Council of 1 Dec 2026**; Parliament has **named joint lead committees (IMCO + ITRE) and co-rapporteurs** and plans a position by **27 Apr 2027**; **no general approach, no trilogue** |
+| **Latest text** | Base text = **COM(2026) 502 final** (3 June 2026). The **first Council compromise text** was drafted in two parts (10 + 24 Nov 2026) but is **not yet obtained/transcribed** (no public ST number for it); the latest public Council document is the Presidency **progress report [ST 15300/26](sources/README.md#council)** (13 Nov 2026) · [base-text extracts](extracts/commission/) |
 | **As of** | **2 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
@@ -17,11 +17,15 @@
 ## One-line status
 
 CADA was tabled on 3 June 2026 as the legislative core of the Tech Sovereignty Package (together with
-Chips Act 2.0, file 2026/0139 — tracked elsewhere); the Council received it on 3 June (cover note
-[ST 10104/26](sources/README.md)), held a first policy debate at the Telecom Council of 9 June 2026, and
-held working-party deliberations on 16 June and 7 July 2026 (the latter the first under the Irish
-Presidency), while Parliament has not yet referred it to committee — no co-legislator position of any
-kind exists yet.
+Chips Act 2.0, file 2026/0139 — tracked elsewhere). In the **Council**, after a completed first
+read-through, the **Irish Presidency drafted the first full compromise text in two parts** (Pillar 3 on
+10 Nov, Pillars 1–2 + general/final provisions on 24 Nov 2026) and reported progress to the **TTE Council
+of 1 December 2026** ([ST 15300/26](sources/README.md#council)); a second compromise text starts in
+December. In **Parliament**, the file runs under the joint committee procedure with **IMCO + ITRE as
+joint lead committees** (co-rapporteurs Solier/ECR and van Lanschot/Greens-EFA), **JURI** and **LIBE**
+giving opinions, and a **planned plenary position on 27 April 2027**. The **EESC** delivered its opinion
+on 23 September 2026 and the **EDPS** on 29 July 2026. No general approach and no formal Parliament
+position yet exist — and the Council compromise operative text is not yet transcribed into this repo.
 
 ## Where each institution stands
 
@@ -33,37 +37,44 @@ kind exists yet.
 - **Next:** Call for AI Gigafactories expected July 2026; consultation with Member States/EIB Group on "European equity capacity at scale"
 
 ### Council of the EU — co-legislator
-- **Stage:** Working-party examination under way — proposal received 3 June 2026, circulated 4 June as [ST 10104/26 + ADD 1](sources/README.md) (Telecom WP lead; routing TELECOM/CYBER/MI/COMPET/IA/CODEC); **working-party deliberations 16 June and 7 July 2026** (the 7 July session the first under the Irish Presidency)
-- **Latest act:** **Second Council working-party deliberation, 7 July 2026** (`DELIB_WP_byCONSIL` in the EUR-Lex/Cellar procedure history, phase RDG1; references agenda CM 3483/26 and working document WK 10169/26 — existence only, **no ST compromise number**, substance not public) — the first WP session under the Irish Presidency, following the first deliberation on 16 June 2026. Both preceded by the policy debate "Technological Sovereignty" at the formal Telecom Council, 9 June 2026 (ministers **welcomed the package**; convergence on reducing dependencies while preserving openness, anti-lock-in procurement and open source) — [timeline](TIMELINE.md) · [main results (IEU mirror)](https://ieu-monitoring.com/editorial/main-results-of-the-eu-telecommunications-council-on-9-june-2026/1243080)
-- **Owner:** Cyprus Presidency (until 30 June 2026), then Ireland (from 1 July 2026)
-- **Position:** No formal position — no Presidency compromise text, no general approach; the 9 June debate yielded only general orientations and the 16 June / 7 July working-party deliberations no public outcome, no CADA-specific commitments
-- **Next:** Continued working-party examinations under the Irish Presidency (from 1 July 2026); watch the Council register for the first compromise ST number
+- **Stage:** Working-party examination well advanced — proposal received 3 June 2026, circulated 4 June as [ST 10104/26 + ADD 1](sources/README.md) (Telecom WP lead; routing TELECOM/CYBER/MI/COMPET/IA/CODEC). First **read-through completed** over WP Telecom meetings on 7 Jul, 8 Sep, 22 Sep, 29 Sep 2026 (+ online workshops 21 Sep, 5 Oct), after which the Irish Presidency drafted its **first full compromise text in two parts**
+- **Latest act:** **Presidency progress report [ST 15300/26](sources/README.md#council) (13 Nov 2026), taken note of at the TTE (Telecommunications) Council of 1 December 2026** (chaired by Minister Charlie McConalogue; the Presidency gave a progress update on CADA and the DNA — no CADA position adopted). The report records that the Irish Presidency's **first compromise text** was presented in WP Telecom in two parts — **Pillar 3 (Autonomy; Arts 16–44 + Annexes II–III) on 10 Nov** and **Pillars 1 & 2 + general/final provisions (Arts 1–15, 44–48 + Annex I) on 24 Nov 2026** — completing the entire first compromise proposal. **The compromise operative text itself is not yet obtained/transcribed and carries no public ST number** — [timeline](TIMELINE.md) · [Irish Presidency results](https://irish-presidency.consilium.europa.eu/en/news/results-of-the-transport-telecommunications-and-energy-council-telecoms-1-december-2026/)
+- **Owner:** Irish Presidency (1 July–31 December 2026), following Cyprus
+- **Position:** No general approach yet. The progress report (§9–10) summarises the Presidency's **direction of travel** in the first compromise: e.g. Union-assurance-level recognition redrafted and the Commission's power to override national cloud risk assessments replaced by **recommendations answerable within 3 months**; mandated-migration and date-of-application periods extended **12→18 months**; data-centre acceleration-zone designation deadline **6→12 months**; public-procurement scope extended to Directive 2014/25/EU contracting entities; EuroCloud participation clarified as **voluntary**. Outstanding issues (§11) include the European preference in cloud procurement, national-security/defence exemptions, SME-proportionate penalties and recognition-architecture complexity. *(Per-provision Council positions are not asserted here until the compromise text is transcribed.)*
+- **Next:** **Second compromise text** begins December 2026 (Pillar 3 first); watch the Council register for the compromise text's own ST number, then transcribe into `extracts/council/`
 
 ### European Parliament — co-legislator
-- **Stage:** Pre-referral — procedure file open; referral and rapporteurs "pending final decision on the referral". Since **20 July 2026** OEIL reads "**Joint committee responsible**", i.e. the file is flagged for the **joint committee procedure** ([EP Rule 59](https://www.europarl.europa.eu/doceo/document/RULES-10-2025-07-07-RULE-059_EN.html)); an **ITRE shadow rapporteur** is named
-- **Latest act:** **20 July 2026 — OEIL flags the joint committee procedure**: the Key-players block changed from "Committee responsible" to "**Joint committee responsible**" and the legal basis now lists **Rules of Procedure EP 59 and 58** (EP 59 = joint committee procedure — *ex*-Rule 58 under the 9th-term numbering; EP 58 = [budgetary assessment](https://www.europarl.europa.eu/doceo/document/RULES-10-2025-07-07-RULE-058_EN.html), the routine baseline). Control: the sibling file 2026/0139 still reads plain "Committee responsible" with EP 58 only, so this is CADA-specific, not an OEIL template change. Earlier: OEIL lists **Alexandra Geese (Greens/EFA, DE) as ITRE shadow rapporteur** (transparency meetings logged: Geese × Bitkom and Geese × Nscale on 09/06/2026; plus a 02/06/2026 meeting **Ballarín Cereza (S&D, ES; OEIL "Other Member")** × BSA | The Software Alliance — disclosure only, no procedural step) — [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD)) · [triage](docs/triage/2026-07-20-issue-33.md) · pre-proposal [EPRS briefing](sources/README.md) (Dec 2025)
-- **Owner:** Not yet assigned, and under Rule 59 there will be **no single lead**: two or three committees share competence with joint meetings, a joint vote and **one rapporteur each**. **ITRE remains the strongest candidate** (the Greens/EFA shadow sits there); the partner committee is **not named by OEIL** — IMCO is a plausible pairing given the Art 114 TFEU basis, but that is inference, not sourced fact. Verify at the formal referral
-- **Position:** None yet; early individual reactions only (see [stakeholders](docs/stakeholders.md) for MEP comments)
-- **Next:** Formal committee referral — and with it the **composition of the joint committee** and the per-committee rapporteurs
+- **Stage:** **Committees assigned under the joint committee procedure** — **IMCO and ITRE as joint lead committees**, with **JURI** and **LIBE** giving opinions. (This resolves the 20 July 2026 OEIL "Joint committee responsible" flag — [triage](docs/triage/2026-07-20-issue-33.md) — against the earlier inference that ITRE might lead alone.) No draft report or committee vote yet
+- **Latest act:** Committee set-up and rapporteurs confirmed, as recorded in the Council progress report **[ST 15300/26](sources/README.md#council) §4 (13 Nov 2026)**: co-rapporteurs **Diego SOLIER** (ECR, ES — ITRE) and **Reinier VAN LANSCHOT** (Greens/EFA, NL — IMCO); **JURI** opinion rapporteur **Sergey LAGODINSKY** (Greens/EFA, DE); **LIBE** opinion rapporteur **Kristian VIGENIN** (S&D, BG). **Parliament plans to adopt its position on 27 April 2027.** (Exact referral date not public; earlier OEIL listed Alexandra Geese (Greens/EFA, DE) as an ITRE shadow.) — [Oeil](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD))
+- **Owner:** Joint IMCO + ITRE (one rapporteur each: van Lanschot / Solier); JURI + LIBE for opinion
+- **Position:** None yet — no draft report; early individual reactions only (see [stakeholders](docs/stakeholders.md) for MEP comments)
+- **Next:** Committee draft reports / draft opinions from IMCO, ITRE, JURI and LIBE; plenary position targeted **27 April 2027**
 
 ### Advisory bodies & Member States
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EESC** | Opinion in preparation (INT/1126) — rapporteur **Miroslav HAJNOŠ** (Workers/GR II, SK), INT section; [opinion page](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act) | Not yet adopted — plenary 608 (23–24 Sep 2026) |
-| **CoR** | Mandatory consultee (cited in the preamble); no opinion scheduled yet | — |
+| **EESC** | **Opinion adopted 23 Sep 2026** (INT/1126; ref **SEC 1043/2026**) — rapporteur **Miroslav HAJNOŠ** (Workers/GR II, SK), INT section; text not yet committed to this repo (adoption per [ST 15300/26](sources/README.md#council) §5) | Delivered — register + digest pending |
+| **EDPS** | **Opinion 14/2026 issued 29 Jul 2026** (per [ST 15300/26](sources/README.md#council) §6); text not yet committed | Delivered — register + digest pending |
+| **CoR** | Mandatory consultee (consultation requested 30 Sep 2026); asked to opine **by its plenary of 2–3 Dec 2026** | Pending |
 | **Member States** | **NL BNC-fiche on CADA** (26 Jun 2026, published 2 Jul — Kamerstuk 22112, nr. 4395) + **NL BNC-fiche on the umbrella Tech Sovereignty Communication incl. Open Source Strategy** (COM(2026) 503; 10 Jul 2026, published 22 Jul — Kamerstuk 22112, nr. 4406) — [register](sources/README.md#member-state-positions); earlier: NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026, supporting earlier DE + DK non-papers on CADA) | NL formal position: subsidiarity positive, **proportionality "positief met kanttekeningen"** — welcomes compute/sovereignty aims but contests the acceleration-zone designation duty + deadlines, the missing geographic-spread mechanism, the central-information-point constraints and the Commission override of national cloud assurance levels; wants a "meer gerichte en evenredige uitwerking". On the umbrella Communication: broadly supportive and positive on the **open-source-first** strategy (Art 41), but flags the **AI value-chain gap** (no instrument develops AI models/software) and will seek clarification on the open-source-first principle's scope — [`docs/member-state-positions.md`](docs/member-state-positions.md#netherlands) |
 
 ## Next milestones to watch
 
 - [x] **NL BNC-fiches** — the **CADA fiche** *landed 26 Jun 2026* (published 2 Jul; Kamerstuk 22112, nr. 4395) and the **umbrella Tech Sovereignty Communication fiche** *landed 10 Jul 2026* (published 22 Jul; nr. 4406, COM(2026) 503, incl. Open Source Strategy) — [digest](docs/member-state-positions.md#netherlands). **Now watch:** the DiZa written consultation treating the CADA fiche (29 Sep 2026); the separate Chips Act 2.0 fiche (nr. 4407, transmitted 10 Jul) is tracked in the sibling repo
-- [ ] **EP committee referral + joint-committee composition** — OEIL flagged the file for the **Rule 59 joint committee procedure** on 20 Jul 2026, so the referral should designate **two or three co-lead committees** (one rapporteur each), not a single lead. ITRE the strongest candidate (Greens/EFA shadow Alexandra Geese already named); partner committee unnamed — [triage](docs/triage/2026-07-20-issue-33.md)
+- [x] **EP committee set-up** — resolved: **joint lead IMCO + ITRE** (co-rapporteurs van Lanschot / Solier), **JURI + LIBE** opinions, per [ST 15300/26](sources/README.md#council) §4. **Now watch:** the IMCO/ITRE draft reports and JURI/LIBE draft opinions
+- [ ] **EP plenary position** — Parliament plans to adopt on **27 April 2027** (per ST 15300/26)
+- [x] **First Presidency compromise text** — drafted by the Irish Presidency in two parts (Pillar 3 on 10 Nov, Pillars 1–2 + general/final on 24 Nov 2026). **Now watch:** the compromise text's own **ST number** on the register, then **transcribe into `extracts/council/`** (the `transcribe-council-extract` skill) and fill `data/positions.csv` / `docs/what-changed.md`
+- [ ] **Second Council compromise text** — begins December 2026 (Pillar 3 first), per ST 15300/26 §8
+- [ ] **CoR opinion** — requested 30 Sep 2026; due by the CoR plenary of **2–3 Dec 2026**
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026)
-- [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [ ] **EESC opinion** on CADA (INT/1126; rapporteur Hajnoš) — plenary 608, 23–24 Sep 2026
+- [x] **EESC opinion** on CADA (INT/1126; rapporteur Hajnoš) — **adopted 23 Sep 2026** (SEC 1043/2026); register + digest pending
+- [ ] **EDPS Opinion 14/2026** (29 Jul 2026) — register + digest pending
 - [ ] Indicative political-agreement window **~Q4 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **assurance-level criteria (Annex II / Arts 16–28)** — analyses expect pressure in negotiation from Member States with established hyperscaler relationships
 
-<!-- "What changed in the latest text vs earlier reporting" intentionally omitted: only the Commission
-     proposal exists; nothing has diverged yet. Add the section (and docs/what-changed.md) with the first
-     Council compromise text or EP draft report. -->
+<!-- "What changed in the latest text vs earlier reporting" still omitted: the Council's first compromise
+     text exists (drafted 10 + 24 Nov 2026) but its operative text has not yet been obtained/transcribed,
+     so there is nothing to diff provision-by-provision yet. Build the section (and docs/what-changed.md)
+     once the compromise ST text is transcribed into extracts/council/. The progress report ST 15300/26
+     §9-10 describes the Presidency's direction of travel but is not the operative text. -->
