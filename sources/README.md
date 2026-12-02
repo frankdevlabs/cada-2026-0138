@@ -24,6 +24,7 @@
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
 | `ST-10104-2026` | Cover note — transmission of COM(2026) 502 to the Council (+ ADD 1 annexes) | 2026-06-04 | `sources/council/` (INIT + ADD 1) | [register INIT](https://data.consilium.europa.eu/doc/document/ST-10104-2026-INIT/en/pdf) · [ADD 1](https://data.consilium.europa.eu/doc/document/ST-10104-2026-ADD-1/en/pdf) |
+| `ST-15300-2026` | Presidency progress report (to COREPER → TTE Council of 1 Dec 2026) | 2026-11-13 | [`council/ST-15300-2026_progress-report_2026-11-13.pdf`](council/ST-15300-2026_progress-report_2026-11-13.pdf) | [register INIT](https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf) |
 
 ## European Parliament
 
@@ -36,7 +37,8 @@
 
 | ID | Title | Date | Hosted file | Provenance |
 |---|---|---|---|---|
-| — | EESC opinion on CADA (in preparation) | — | none yet | [EESC opinion page](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act) |
+| — | EESC opinion on CADA — delivered (`SEC 1043/2026`); text not yet committed | 2026-09-23 | none yet | [EESC opinion page](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act) (adoption per [ST 15300/26](https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf) §5) |
+| — | EDPS Opinion 14/2026 on the CADA proposal; text not yet committed | 2026-07-29 | none yet | per [ST 15300/26](https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf) §6 |
 
 ## Member-state positions
 

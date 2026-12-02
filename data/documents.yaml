@@ -95,6 +95,34 @@ documents:
       WP as lead. Future Presidency compromise texts on this file will appear as new ST numbers —
       watch this register stream.
 
+  - id: ST-15300-2026
+    title: "Presidency progress report on the CADA proposal (to COREPER, for submission to the TTE Council of 1 December 2026)"
+    body: Council
+    date: 2026-11-13
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf
+    local: sources/council/ST-15300-2026_progress-report_2026-11-13.pdf
+    notes: >-
+      Irish Presidency progress report (NOTE from Presidency to COREPER; TELECOM 523, CYBER 442,
+      MI 1115, COMPET 1293, IA 285, CODEC 2046), submitted to the TTE (Telecommunications) Council
+      of 1 December 2026, which took note of it. Not a compromise text — a state-of-play report, but
+      it records the first authoritative account of Council progress: after a completed first
+      read-through (WP Telecom on 7 Jul, 8 Sep, 22 Sep, 29 Sep 2026) and two online workshops (21 Sep,
+      5 Oct), the Presidency drafted the FIRST Council compromise proposal in two parts — Pillar 3
+      (Autonomy; Title IV / Arts 16-44 + Annexes II-III) presented in WP Telecom on 10 Nov 2026, and
+      Pillars 1 & 2 plus general/final provisions (Arts 1-15, 44-48 + Annex I) on 24 Nov 2026 —
+      completing the entire first compromise; a second compromise text starts in December 2026 (Pillar
+      3 first). §9-10 summarise the Presidency's main changes (e.g. Union-assurance-level recognition
+      redrafted; risk-assessment Commission override replaced by recommendations answerable within 3
+      months; migration period 12 -> 18 months; data-centre acceleration-zone designation deadline 6 ->
+      12 months; public-procurement scope extended to Directive 2014/25/EU contracting entities; date of
+      application 12 -> 18 months). The report does NOT carry a public ST number for the compromise text
+      itself. Also records (as Council-confirmed facts): EP joint lead committees IMCO + ITRE, co-
+      rapporteurs Diego SOLIER (ECR, ES / ITRE) and Reinier VAN LANSCHOT (Greens/EFA, NL / IMCO), JURI
+      opinion (Sergey LAGODINSKY) and LIBE opinion (Kristian VIGENIN), EP position planned 27 Apr 2027;
+      EESC opinion delivered 23 Sep 2026 (SEC 1043/2026); CoR to opine by its 2-3 Dec 2026 plenary; EDPS
+      Opinion 14/2026 of 29 Jul 2026. Fetched from the Council register via the shared WAF fetcher.
+
   - id: OEIL-2026-0138
     title: "Procedure file 2026/0138(COD) — Cloud and AI Development Act"
     body: Parliament
@@ -102,8 +130,11 @@ documents:
     limite: false
     url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD)
     notes: >-
-      Parliament procedure file — link-only, no committed file. Committee referral and rapporteur
-      appointment pending (ITRE expected).
+      Parliament procedure file — link-only, no committed file. Joint committee procedure: IMCO and
+      ITRE are joint lead committees with co-rapporteurs Diego SOLIER (ECR, ES / ITRE) and Reinier VAN
+      LANSCHOT (Greens/EFA, NL / IMCO); JURI and LIBE give opinions (rapporteurs Sergey LAGODINSKY and
+      Kristian VIGENIN). EP plans to adopt its position on 27 Apr 2027 (as recorded in ST 15300/26,
+      13 Nov 2026).
 
   - id: EPRS-BRI-2025-779251
     title: "EPRS briefing — 'EU cloud and AI development act' (Commission initiative in preparation)"
