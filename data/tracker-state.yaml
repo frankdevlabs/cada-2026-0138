@@ -5,56 +5,61 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: "2026-12-02T12:50:18Z"
+last_run: "2026-12-08T12:51:46Z"
 sources:
   T1-01:
-    last_seen_hash: "sha256:68e1ed191e32a62b0951d30991a21f08158c06cf592c286a2dcef4e24358d97e"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (132785 bytes). Hash changed (normalizer re-based + lobby/meeting-entry drift class). Core procedure UNCHANGED vs 2026-12-01: Status 'Awaiting committee decision'; joint ITRE (rapp. SOLIER Diego, ECR) / IMCO (rapp. VAN LANSCHOT Reinier, Greens/EFA, 24/06); opinion rapporteurs present. Only PE ref is PE797.430 (Committee draft report, 17/11); EESC CES1043/2026 present. No provisional-agreement/general-approach/Council-position/first-reading/trilogue token ('adopted' = nav menu). OEIL URL already in OPEN #43; no new substance -> no comment. Hash updated."
+    last_seen_hash: "sha256:d25fefddbea2d5d49e4a04dffc48704435ea1cd104d414dbd39e95ff842317fe"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (133660 bytes). Hash changed (normalizer re-based + lobby/meeting-entry drift class — new transparency-register meeting rows TERNA ENERGY/Macquarie/Engineering Ingegneria/Multiverse/Forefront dated 30/11-02/12/2026). Core procedure UNCHANGED vs 2026-12-02: Status 'Awaiting committee decision'; joint ITRE (rapp. SOLIER Diego, ECR) / IMCO (rapp. VAN LANSCHOT Reinier, Greens/EFA, 24/06); opinion rapporteurs present. Only PE ref is PE797.430 (Committee draft report, 17/11); EESC CES1043/2026 present. No provisional-agreement/general-approach/Council-position/first-reading/trilogue token ('adopted' = nav menu). OEIL URL already in OPEN #43; no new substance -> no comment. Hash updated."
   T1-02:
-    last_seen_hash: "sha256:323ce4a3a5dde4ec31cb3fd80ab1fd541673a1cc1c2333b3b734af4b2b6d1754"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: plain curl, single Accept application/xml;notice=object + -L -> object notice (HTTP 200, 171988 bytes — the FULL object notice; last run returned the abbreviated 6660-byte variant). Two-state abbreviated/full oscillation; the full-population event is already tracked in OPEN #59. WORK identity unchanged (52026PC0502 = COM(2026)502 final = 2026/0138); no corrigendum/new manifestation of the proposal; related-work dates (to 2026-11-10) are the already-tracked EESC opinion + committee draft report. Not a new hit; stored the full-notice hash and noted oscillation."
+    last_seen_hash: "sha256:e7d61dd7f19b272a8b30c9e655e89308131b8c725b1500e252911e8d61d4a712"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: plain curl, single Accept application/xml;notice=object + -L -> object notice (HTTP 200, 6660 bytes — the ABBREVIATED variant this run; last run returned the full 171988-byte variant). Known two-state abbreviated/full oscillation (full-population event tracked in OPEN #59). WORK identity unchanged (52026PC0502 = COM_2026_0502_FIN.ENG = 2026/0138); no corrigendum/new manifestation of the proposal. Not a new hit; stored the abbreviated-notice hash and noted oscillation."
   T1-03:
-    last_seen_hash: "sha256:46ed88efa4bd1b80f5a0e9980b9b887331531b63cb16a8055e7bfb05af1f5ed6"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: curl HTTP 202 (WAF); refetched via fetch_blocked_doc.py (browser tier, exit 0, 114633 bytes, no awswaf/gokuProps marker). Hash changed (normalizer re-based + known EUR-Lex HIS two-state oscillation, #61). HIS substance unchanged: procedure 2026/0138 'Ongoing'; latest dates 03/06, 23/09, 24/09/2026 (proposal + EESC consultation); no provisional-agreement/general-approach/Council-position/first-reading/trilogue/adopted event; no OJ number. Not a hit; hash updated."
+    last_seen_hash: "sha256:3c407aa9b3f66d9089486edd3b71fec2137c2284318231d512f8dc246c1ebb19"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: curl HTTP 202 (WAF); refetched via fetch_blocked_doc.py (browser tier, exit 0, 115648 bytes, no awswaf/gokuProps marker). Hash changed (normalizer re-based + known EUR-Lex HIS two-state oscillation, #61). HIS substance unchanged: procedure 2026/0138 'Ongoing'; only events proposal (03/06) + EESC opinion (23-24/09/2026); no provisional-agreement/general-approach/Council-position/first-reading/trilogue/adopted event; no OJ number. Not a hit; hash updated."
   T1-04:
     last_seen_hash: "sha256:75e74ef5354a728cae9de3f557cfd28a09e68d519a5c77552bcb3cf20910d932"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (pdf, 1281425 bytes). Normalized PDF-text hash IDENTICAL to last-good 75e74ef5 — no new ST content, still base ST-10104-2026-INIT cover note. Highest-priority stream — still watching for the ST number tied to Council WP deliberations (#16/#31), esp. after the 1 Dec Telecom Council CADA progress discussion (new #67). last_seen_at advanced."
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (pdf, 1281425 bytes). Normalized PDF-text hash IDENTICAL to last-good 75e74ef5 — no new ST content, still base ST-10104-2026-INIT cover note. Highest-priority stream — still watching for the ST number tied to Council WP deliberations (#16/#31) and the 1 Dec Telecom Council CADA progress discussion (#67). last_seen_at advanced."
   T1-05:
-    last_seen_hash: "sha256:072ea3a3615a950f2dea02e2ae70fce0ea928d4a3050e520e0750a32234a2c9d"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (57200 bytes). Hash changed (normalizer re-based + rotating-related-content drift class). Body substance unchanged — CADA policy page intact; zero corrigendum/delegated-act/implementing-act/provisional-agreement/general-approach/trilogue/council-position token. Not a hit; hash updated."
+    last_seen_hash: "sha256:80a04080647b8859904d1080a57f7f2a8746b526ce9a3ac8c3275bb3ff525b8e"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (57200 bytes). Hash changed (normalizer re-based + rotating-related-content drift class). Body substance unchanged — CADA policy page intact; zero scope token (no corrigendum/delegated-act/implementing-act/provisional-agreement/general-approach/trilogue/council-position). Not a hit; hash updated."
   T1-06:
-    last_seen_hash: "sha256:676929b9ab5a7ae884a5bd42f9423ca8c4af05007b3e903b6bf438b9ca1e24ae"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (53699 bytes). Hash changed (normalizer re-based; library-page two-state oscillation). Download set UNCHANGED (COM(2026) 502 Proposal + Annex + SWD(2026) 502 IA + Summary); zero corrigendum/delegated/implementing token. Not a hit; hash updated."
+    last_seen_hash: "sha256:c8bfd3c8eb6f7c095612ccb050f2b0c9d797fc40653308b3a209578e029ec985"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (53699 bytes). Hash changed (normalizer re-based; library-page two-state oscillation). Download set UNCHANGED (COM(2026) 502 Proposal + Annexes + SWD(2026) 502 IA + Summary; 'adopted a proposal' = original adoption language); zero corrigendum/delegated/implementing token. Not a hit; hash updated."
   T1-07:
     last_seen_hash: "sha256:be880729690701b4258cd3602fa01be9a358c24df0383ad8efcaf5e0e87a4fbb"
     last_seen_at: "2026-11-24T12:49:49Z"
-    note: "2026-12-02: UNREACHABLE this run (6th consecutive fail). Plain curl HTTP 202 (AWS-WAF); fetch_blocked_doc.py browser tier ALSO returned the AWS-WAF challenge page (token obtained but gokuProps/awswaf marker present) -> no valid body. Also failed 2026-11-25/26/27/30/12-01; last good 2026-11-24. Hash NOT updated, last_seen_at NOT advanced; already tracked in source-health #49. Not yet sustained (threshold 14 days); will retry next run."
+    paused: true
+    paused_at: "2026-12-08T12:51:46Z"
+    first_failed_at: "2026-11-25T00:00:00Z"
+    last_failed_at: "2026-12-08T12:51:46Z"
+    unreachable_reason: "legislative-train page returns HTTP 202 / AWS-WAF challenge to plain curl AND to fetch_blocked_doc.py browser tier (token obtained but gokuProps/awswaf marker present) -> no valid body"
+    note: "2026-12-08: AUTO-PAUSED after failing every run across the full 14-day window (last good 2026-11-24; failed 11-25/26/27/30, 12-01/02, 12-08). Both tiers (plain curl + headless-browser WAF bypass) returned the AWS-WAF challenge page; 7th consecutive failing run. Unreachable-by-design — content is redundant with T1-01 (OEIL) and T1-03 (EUR-Lex HIS), both reachable. Hash NOT updated, last_seen_at NOT advanced. Pause noted in source-health #49. Resume only after manual intervention (e.g. a working WAF bypass for europarl.europa.eu/legislative-train)."
   T1-08:
-    last_seen_hash: "sha256:8d6957b0aa1edf452fba57e5c5fc3fbf1fe13b4ce627d50d6fa3cb976489b90c"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (317910 bytes). Hash changed (normalizer re-based + rotating-news drift). NOT a material hit: EESC opinion core block intact — Adopted 23/09/2026; INT/1126; 2026/0138 (COD). The lone 'provisional agreement' token is the stale 2023 AI-Act item in the rotating news block, not the CADA opinion. No new EESC development. Hash updated."
+    last_seen_hash: "sha256:5991c87f84e8126cc24e5eda04694945617a7a0a761b9de402927bd94fbbaa41"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (318369 bytes). Hash changed (normalizer re-based + rotating-news drift). NOT a material hit: EESC opinion core block intact — Adopted 23/09/2026; INT/1126; CELEX 52026AE1043; 2026/0138 (COD). The lone 'provisional agreement' token is the stale Dec-2023 AI-Act item in the rotating news block, not the CADA opinion. No new EESC development. Hash updated."
   T1-09:
-    last_seen_hash: "sha256:bedaef02d5fbe43a594ff88a22ecf29d04447c8d4420d5dd95dad4215f92265e"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (RSS, 63297 bytes). Hash changed = new feed-head items, all OFF-FILE: kst-1282964/blg-1282965 schriftelijk overleg over geannoteerde agenda informele Europese Raad 13 nov; kst-1282600/blg-1282601 'Tussentijds verslag EU-rapporteurs Spaar- en Investeringsunie' (Savings & Investment Union); kst-1282681/blg-1282683 veehouderij-strategie fiche. No new in-scope CADA/Chips BNC-fiche item. Not a hit; hash updated."
+    last_seen_hash: "sha256:1c19bf58746a6427a58c942e8f3eefff73b60a8978b4930c33e17770a51459bf"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (RSS, 63768 bytes). Hash changed = new feed-head items, all OFF-FILE: kst-1284157/blg-1284158 'Uitstel toezending BNC-fiche' for the European Union Critical Communication System (EUCCS) — not CADA/Chips; kst-1283933/blg-1283935/blg-1283934 'Kwartaalrapportage EU-wetgevingsonderhandeling Q3 2026' (generic all-files negotiation report, no CADA scope keyword); blg-1283777/kst-1283775 tussenverslag 28e regime/EU Inc.; blg-1283713 fiche herziening normalisatieverordening; blg-1283523 SIFA Jordanie. No new in-scope CADA/Chips BNC-fiche item (Chips Act 2.0 fiche still outstanding). Not a hit; hash updated."
   T1-10:
-    last_seen_hash: "sha256:aa486f5fbde427ae06203a40320361b5c54a7bba00ec04a0c1e85808167f1b69"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (RSS, 68736 bytes). Hash changed = new feed head: kst-1282921/blg-1282922 'Geannoteerde agenda Transportraad 30 nov' (Transport Council, OFF-FILE — not Telecom/TTE). In-scope CADA motion 1265 (Van den Berg, CADA/DNA-onderhandelingen) UNCHANGED and already in OPEN #65; datacenter-versnellingszones items likewise in #65; 1266 (encryptiesleutels satelliet) / 1267 (handhavingstekorten tech) off-file. No new CADA substance. Not a hit; hash updated."
+    last_seen_hash: "sha256:c9e40c19c7cb2dcb02ef7c1e008d99d17e32bb3c77a7e6bd739a5ae89c1dd585"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (RSS, 68427 bytes). Hash changed = new Telecomraad stukken. Verified the headline new item kst-1284062/blg-1284063 'Geannoteerde Agenda Formele Telecomraad 1 december 2026' (nr. 1271, 17/11) by fetching the full PDF: the two substantive agenda points are (1) MSS satellite general approach and (2) a broad 'Advancing European AI safety and resilience' policy debate (AI-verordening enforcement + European AI infra/capacity) — NEITHER mentions CADA/cloud/datacenter/cloud-sovereignty; the lone 'digitale soevereiniteit' is in the satellite-trilogue context. OFF-FILE. Other new items off-file: Energieraad 29 Oct verslag; Transportraad 30 Nov agenda; motie 1269 (El Boujdaini, stalkerware). In-scope CADA motie 1265 (Van den Berg, CADA/DNA) UNCHANGED and already in OPEN #65. No new CADA substance. Not a hit; hash updated."
   T1-11:
-    last_seen_hash: "sha256:78537e389e356e25803104288ad6339edd214fd441a92f4c28239adc3505f088"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (98657 bytes). Hash changed (normalizer re-based + listing drift). Zero scope-keyword match (no cloud/CADA/soevereiniteit/datacentrum/tech sovereignty/2026/0138/AI development/cloudverordening) in the national digital-government news listing. Not a hit; hash updated."
+    last_seen_hash: "sha256:7096658f9373342b2b86795f64b3874133d601721a18e9a32c87df02a0adc007"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (98683 bytes). Hash changed (normalizer re-based + listing drift). Zero scope-keyword match (no cloud/CADA/soevereiniteit/datacentrum/datacenter/tech sovereignty/2026/0138/AI development/cloudverordening/cloudsoevereiniteit) in the national digital-government news listing. Not a hit; hash updated."
   T1-12:
     last_seen_hash: "sha256:141f1ab89a6b3af3a5c672e84e359f0e80284390e314cb2e27124ba9878dd5d3"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (RSS, 6266 bytes). Normalized hash IDENTICAL to last-seen 141f1ab8 — Kamervragen feed unchanged; top item still ah-1281744 (Aanhangsel 748, CADA acceleration zones, already issue #63). Not a hit; last_seen_at advanced."
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (RSS, 6266 bytes). Normalized hash IDENTICAL to last-seen 141f1ab8 — Kamervragen feed unchanged; top item still ah-1281744 (Aanhangsel 748, CADA acceleration zones, already issue #63). Not a hit; last_seen_at advanced."
   T1-13:
     seen_refs: []
     last_seen_at: "2026-07-23T11:48:00Z"
@@ -64,20 +69,20 @@ sources:
     first_failed_at: "2026-07-24T11:45:00Z"
     last_failed_at: "2026-08-07T11:51:45Z"
     unreachable_reason: "EP committee-documents listing returns HTTP 202 / AWS-WAF challenge (0 bytes) to plain curl; ep_committee_docs.py finds 0 es_document blocks"
-    note: "2026-12-02: SKIPPED (auto-paused 2026-08-07 after 10 consecutive WAF failures); remains paused pending manual intervention. MANUAL UN-PAUSE STILL URGENT: first EP committee document on the file (Committee draft report PE797.430, 17/11/2026, joint ITRE/IMCO) is live in OEIL — exactly the stream T1-13 should catch, currently caught only via T1-01/OEIL. Recommend un-pause + switch to fetch_blocked_doc.py headless-browser fallback. Reiterated in source-health #49. seen_refs kept []."
+    note: "2026-12-08: SKIPPED (auto-paused 2026-08-07 after 10 consecutive WAF failures); remains paused pending manual intervention. MANUAL UN-PAUSE STILL URGENT: first EP committee document on the file (Committee draft report PE797.430, 17/11/2026, joint ITRE/IMCO) is live in OEIL — exactly the stream T1-13 should catch, currently caught only via T1-01/OEIL. Recommend un-pause + switch to fetch_blocked_doc.py headless-browser fallback. Reiterated in source-health #49. seen_refs kept []."
   T2-01:
-    last_seen_hash: "sha256:85196cc21d083e4c5a3a5a190689af5510bf6aff183ae3013305205f2d337f80"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200, feed healthy on /rss/feed.xml (4201 items, full archive). Hash changed = new items at feed head; zero in-scope match (CADA/Cloud and AI Development Act/tech sovereignty/EU cloud) in the first 40 feed-head items. Not a hit; hash updated."
+    last_seen_hash: "sha256:4e6ca57e5d2af6f23d54f942468a34c9e441e1fcc832a6cf7df6bc3fc9b70f16"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200, feed healthy on /rss/feed.xml (4223 items, full archive). Hash changed = new items at feed head; zero in-scope match in the first 40 feed-head items. The 6 whole-feed 'tech sovereignty' occurrences are all OLD archive items (newest 29/06/2026), none at the head. Not a hit; hash updated."
   T2-02:
-    last_seen_hash: "sha256:5e35b1bc306156e19d8699d0f1c3460778025062023b3d4011bcec2b4b67751b"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (215870 bytes). Hash changed (normalizer re-based + listing drift). Zero in-scope scope-phrase match (CADA/soevereiniteit/acceleration-zone/versnellingszone/Europese-cloud/2026/0138/cloud-and-ai). Not a hit; hash updated."
+    last_seen_hash: "sha256:49c139d953b2ad0801f888836f76dda52e4575abfa65a10cdf28bf31cf5cc5cf"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (216157 bytes). Hash changed (normalizer re-based + listing drift). Zero in-scope scope-phrase match (CADA/soevereiniteit/acceleration-zone/versnellingszone/europese cloud/2026/0138/cloud-and-ai); 'datacenter' appears only as site boilerplate (DDA trade term), not a CADA-context article. Not a hit; hash updated."
   T2-03:
-    last_seen_hash: "sha256:995186b2538afd71f9fc61aea8056d12404189786b235e9669d9b9c09b53adce"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 (126378 bytes). Hash changed (normalizer re-based). NLdigital news listing — zero in-scope scope-phrase match (CADA/soevereiniteit/tech sovereignty/cloud-and-ai/2026/0138/cloudverordening/cloudsoevereiniteit). Not a hit; hash updated."
+    last_seen_hash: "sha256:0c1797c71565e5bf831fbe753fbceacfa9eb0b28f158bd73233bfa657613a9d3"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 (126378 bytes). Hash changed (normalizer re-based). NLdigital news listing — zero in-scope scope-phrase match (CADA/cloud/soevereiniteit/tech sovereignty/cloud-and-ai/2026/0138/cloudverordening/cloudsoevereiniteit). Not a hit; hash updated."
   T2-04:
-    last_seen_hash: "sha256:b7ef778adac1044056f34b3dfe2a107db0c426b63865a32a66acd4c81acb147f"
-    last_seen_at: "2026-12-02T12:50:18Z"
-    note: "2026-12-02: HTTP 200 on /feed (no trailing slash), RSS healthy (50 items). Hash changed = new feed-head items. HIT: idx 10 'Main results of the EU Telecommunications Council on 1 December 2026' (01 Dec) — TTE Council discussed progress on the Digital Networks Act and the Cloud and AI Development Act; Tier-1-grade Council signal -> OPENED #67 (label council). idx 9 (mobile satellite services Council position) and idx 27 ('EU industrial AI blueprint', Snabe advisory) are off-file. Hash updated."
+    last_seen_hash: "sha256:4448a36028b303ff05f39b9b61cef4e0bde2b7c3fbf5d07059aa05c4e2d2f156"
+    last_seen_at: "2026-12-08T12:51:46Z"
+    note: "2026-12-08: HTTP 200 on /feed (no trailing slash), RSS healthy (50 items). Hash changed = new feed-head items. Zero in-scope filter match in the first 40 items (CADA/Cloud and AI Development Act/2026/0138/tech sovereignty/technological sovereignty/Telecom(munications) Council/EuroCloud/cloud sovereignty); top items off-file (ECB president, EU carbon market, social security pass, Greek state aid, drought). The 1 Dec Telecom Council CADA item (OPEN #67) has scrolled past the head; no new council signal. Not a hit; hash updated."
