@@ -26,7 +26,7 @@ transfers and relates to operational autonomy too".
 | I — General provisions | 1–2 | Subject matter, definitions — [extracts](../extracts/commission/COM-2026-502_general-provisions-art1-2.md) |
 | II — Research, development and deployment activities for the cloud and AI ecosystem | 3–9 | Cloud and AI Leadership Initiatives: objectives, Experience and Acceleration Centres for AI (built on the EDIHs), implementation mechanisms, national cloud-and-AI strategies (within 1 year of entry into force), frontier AI priority projects + compute allocation — [extracts](../extracts/commission/COM-2026-502_leadership-initiatives-art3-9.md) |
 | III — Data centre capacities | 10–15 | Member-State **acceleration zones** (designation, conditions, single information points, facilitated permitting); Commission-designated **data centre strategic projects**; Union capacity-gap monitoring — [extracts](../extracts/commission/COM-2026-502_data-centres-art10-15.md) |
-| IV — Autonomy | 16–44 | Ch I (16–28): **Union cloud sovereignty framework** — four assurance levels (requirements in Annex II), recognition via national competent authorities, third-country recognition ([Art 18](../extracts/commission/COM-2026-502_sovereignty-framework-art16-28.md#article-18)), self-assessment (level 1) vs third-party audit (levels 2–4), central repository, transparency, penalties, mutual assistance, cross-border enforcement — [extracts](../extracts/commission/COM-2026-502_sovereignty-framework-art16-28.md). Ch II "Demand-side measures" (29–33): public-sector **risk assessments**, minimum-level **procurement obligations** (level-1 floor; levels 2–4 where activities have public-order relevance), NIS2-sector private entities may run equivalent impact assessments, Union-added-value procurement criteria, innovation-procurement monitoring — [extracts](../extracts/commission/COM-2026-502_public-sector-use-art29-33.md). Ch III (34–36): **EuroCloud Federation** (public-sector cloud federation, service sharing, cost recovery) — [extracts](../extracts/commission/COM-2026-502_eurocloud-federation-art34-36.md). Ch IV (37–40): Commission **common procurement framework** (incl. Financial Regulation derogations, fee-based cost compensation) — [extracts](../extracts/commission/COM-2026-502_common-procurement-art37-40.md). Ch V (41–44): **open source** — preference obligation, sharing/reuse of publicly-developed software, EU Open Source Solutions Catalogue, network of OSPOs — [extracts](../extracts/commission/COM-2026-502_open-source-art41-44.md). *(The memorandum mislabels the open-source chapter "Chapter VI"; the operative text says Chapter V.)* |
+| IV — Autonomy | 16–44 | Ch I (16–28): **Union cloud sovereignty framework** — four assurance levels (requirements in Annex II), recognition via national competent authorities, third-country recognition ([Art 18](../extracts/commission/COM-2026-502_sovereignty-framework-art16-28.md#article-18)), self-assessment (level 1) vs third-party audit (levels 2–4), central repository, transparency, penalties, mutual assistance, cross-border enforcement — [extracts](../extracts/commission/COM-2026-502_sovereignty-framework-art16-28.md). Ch II "Demand-side measures" (29–33): public-sector **risk assessments**, minimum-level **procurement obligations** (level-1 floor; levels 2–4 where activities have public-order relevance), NIS2-sector private entities may run equivalent impact assessments, Union-added-value procurement criteria, innovation-procurement monitoring — [extracts](../extracts/commission/COM-2026-502_public-sector-use-art29-33.md). Ch III (34–36): **EuroCloud Federation** (public-sector cloud federation, service sharing, cost recovery) — [extracts](../extracts/commission/COM-2026-502_eurocloud-federation-art34-36.md). Ch IV (37–40): Commission **common procurement framework** (incl. Financial Regulation derogations, fee-based cost compensation) — [extracts](../extracts/commission/COM-2026-502_common-procurement-art37-40.md). Ch V (41–44): **open source** — measures to encourage use, sharing/reuse of publicly-developed software, EU Open Source Solutions Catalogue, network of OSPOs — [extracts](../extracts/commission/COM-2026-502_open-source-art41-44.md). *(The memorandum mislabels the open-source chapter "Chapter VI"; the operative text says Chapter V.)* |
 | V — Final provisions | 45–48 | Delegated acts (45 — see drafting quirks below), implementing acts (46), review (47), entry into force/application (48) — [extracts](../extracts/commission/COM-2026-502_final-provisions-art45-48.md) |
 
 CADA **amends and repeals nothing** — it is a standalone regulation that interfaces with the Data Act,
@@ -42,8 +42,8 @@ NIS2, DORA, GDPR, the AI Act and the Cybersecurity Act (see
   depending on sensitivity.
 - The framework leaves room for national "à la carte" application (not fully harmonised) — see
   [`fault-lines.md`](fault-lines.md).
-- The Commission may, via implementing acts, require private NIS2-sector entities to run comparable
-  assessments, and identify third countries whose providers can be assessed against the framework.
+- The Commission may require private NIS2-sector entities to assess their risks, by delegated act (Art 31(3)), and
+  identify third countries whose providers can be assessed for level 3, by implementing act (Art 18).
 
 ## Drafting quirks in the source
 
@@ -62,8 +62,8 @@ Observed while transcribing the operative text (all preserved verbatim in the ex
   in a recital, "pursuant Decision" missing "to"); Art 38(9) cites "Regulation (EU, Euratom)
   **2014/2509**", an apparent typo for 2024/2509.
 
-These are the kind of points a first Presidency compromise text typically cleans up — useful markers
-for diffing the first ST version.
+The Council's first compromise text corrects part of these, among them the Article 45 number — see
+[`what-changed.md`](what-changed.md).
 
 > Figures are cited from the proposal/press material; provision-level statements can now be verified
 > against the operative text in [`extracts/commission/`](../extracts/commission/) (working
