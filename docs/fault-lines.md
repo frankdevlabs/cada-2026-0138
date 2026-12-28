@@ -22,7 +22,7 @@
 - **Acceleration zones: mandatory or optional?** ([data centres](provisions/data-centre-acceleration-zones.md))
   Mandatory in the Council text ([ST 15830/26 Art 10](../extracts/council/ST-15830-2026_data-centres-art10-15.md#article-10)), but listed as an open question by the Presidency. Optional in the joint draft
   report and in JURI ([Am 103](../extracts/parliament/CJ18-PR-797430_joint-itre-imco-draft-report.md#amendment-103), [JURI Am 55](../extracts/parliament/JURI-PA-796306_draft-opinion.md#amendment-55)). The Netherlands doubts whether a duty is proportionate.
-- **European preference.** The draft report reserves 30% of larger zones for EU-controlled operators ([Am 125](../extracts/parliament/CJ18-PR-797430_joint-itre-imco-draft-report.md#amendment-125)), JURI 80% of
+- **European preference.** The draft report reserves 30% of larger zones for EU-controlled operators for one year ([Am 125](../extracts/parliament/CJ18-PR-797430_joint-itre-imco-draft-report.md#amendment-125)), JURI 80% of
   capacity ([JURI Am 75](../extracts/parliament/JURI-PA-796306_draft-opinion.md#amendment-75)). The Council only allows Member States to give priority ([ST 15830/26 Art 11](../extracts/council/ST-15830-2026_data-centres-art10-15.md#article-11)).
 - **Grid, water and energy.** The CoR and the draft report want no zone without grid capacity
   ([digest](advisory/CDR-2441-2026.md), [Am 105](../extracts/parliament/CJ18-PR-797430_joint-itre-imco-draft-report.md#amendment-105)). A connection takes five to seven years according to the CoR. The CoR also
