@@ -18,5 +18,6 @@ exclude = [
   "^https://www\\.computable\\.nl",            # bot-blocks / paywalled press host
   "^https://ieu-monitoring\\.com",             # slow host; times out for the CI link checker (mirror copies)
   "^https://www\\.eerstekamer\\.nl",         # slow host; times out for the CI link checker
+  "^https://data\\.europa\\.eu/doi/10\\.2872/935612",   # dead DOI quoted verbatim in JURI amendments (PE797.685)
   "^https://zoek\\.officielebekendmakingen\\.nl",   # RSS watch-feed (Kamervragen); not asserted as a live page link
 ]

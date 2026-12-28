@@ -1,9 +1,9 @@
 # Council extracts — working rules
 
-> **Empty by design (for now).** No Council compromise text exists yet on file 2026/0138 (COD) — only
-> the transmission cover note ST 10104/26. When the first Presidency compromise lands, it gets its own
-> identically-named extract set (`ST-<nnnn>-<yyyy>_<slice>.md`, one file per `tracker.yaml`
-> `extract_slices`), produced with the `transcribe-council-extract` skill.
+> Latest text on file 2026/0138 (COD): the first Presidency compromise, in two parts that together cover the whole
+> proposal. **ST 14918/26** (30 October 2026): Title IV (Articles 16–44), Annexes II–III. **ST 15830/26**
+> (16 November 2026): Articles 1–15 and 45–48, Annex I. A second compromise text gets its own identically-named set
+> (`ST-<nnnn>-<yyyy>_<slice>.md`).
 
 Before adding or editing any file in this directory, read
 [`_TRANSCRIPTION_GUIDE.md`](./_TRANSCRIPTION_GUIDE.md) and follow it. It is the canonical
