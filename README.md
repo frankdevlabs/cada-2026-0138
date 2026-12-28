@@ -11,10 +11,9 @@ A personal, open tracker for the EU **Cloud and AI Development Act (CADA)** prop
 > track. See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`) and `STATUS.md`
 > for why the two are kept apart.
 
-**Current status (high level):** Proposal tabled 3 June 2026 (Tech Sovereignty Package); Council at
-working-party start (cover note ST 10104/26, Telecom WP; policy debate at the Telecom Council of
-9 June 2026); European Parliament at pre-referral — no committee, no rapporteur; no compromise text,
-no general approach, no trilogue. Full snapshot in **[`STATUS.md`](STATUS.md)**.
+**Current status:** both institutions work on their own text. The Council has a complete first compromise text; Parliament has
+a joint ITRE/IMCO draft report. No general approach, no committee vote, no trilogue. Full snapshot in
+**[`STATUS.md`](STATUS.md)**.
 
 ---
 

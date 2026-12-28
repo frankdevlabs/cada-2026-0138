@@ -7,7 +7,8 @@
 
 - **NLdigital** — broadly positive on the package; concerns on financing, bureaucracy/fragmentation
   and feasibility ([Computable round-up](https://www.computable.nl/2026/06/04/techwereld-vrij-positief-over-europese-pakket-voor-digitale-soevereiniteit/)).
-- **Dutch Data Center Association (DDA)** — [first reaction to the EU Sovereign Package](https://www.dutchdatacenters.nl/nieuws/eerste-reactie-dda-op-eu-sovereign-package/)
+- **Dutch Data Center Association (DDA)** — supports the capacity goal; sees grid congestion and long permit procedures as the
+  real limits. [First reaction to the EU Sovereign Package](https://www.dutchdatacenters.nl/nieuws/eerste-reactie-dda-op-eu-sovereign-package/)
   (2026-06-04): supportive of the capacity ambition but warns against oversimplification — sovereignty is
   layered and full EU/non-EU separation is "rarely realistic", so organisations must make their own
   risk-informed choices (a nuance relevant to the four-level [sovereignty framework](provisions/sovereignty-framework.md)).
@@ -50,12 +51,10 @@
   - **Control vs ownership.** Their central legal-design claim is that the assurance criteria turn on
     where a service is *controlled from* rather than who *owns* the provider — "the open window for Big
     Tech is the use of 'control' instead of ownership" — so a formally separated EU subsidiary of a US
-    hyperscaler (EU data location, EU personnel) can qualify. **Caveat:** this is the authors' reading;
-    **Annex II** (the per-level criteria) is *not* transcribed in this repo (the annexes sit in a
-    separate source document), and the [sovereignty-framework](provisions/sovereignty-framework.md)
-    page reports, from secondary sources, that level 3 requires EU *ownership and control*. The two
-    readings cannot yet be reconciled against operative text — verify against Annex II before relying
-    on either.
+    hyperscaler (EU data location, EU personnel) can qualify. The text supports the first half: level 3
+    turns on control, *"not subject to the control of a third country"* in the Council version
+    ([Annex II, 3.1](../extracts/council/ST-14918-2026_annexes-ii-iii.md#annex-ii)). A provider under US control therefore needs a
+    recognition of the United States under Art 18. None exists.
   - **Procurement dependence.** They count **3,609 contracts or MoUs** between EU Member States and
     Microsoft, Amazon or Google worth **€10.8bn**, over two-thirds Microsoft — bearing on
     [public-sector-use](provisions/public-sector-use.md). *Unverified:* the figure comes from the
