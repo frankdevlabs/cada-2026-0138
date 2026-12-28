@@ -92,6 +92,66 @@ CADA and CAII**. Grondhouding: **competence positive**, **subsidiarity positive*
   States alike; the EP is expected to push for **more far-reaching** measures; lead committee/rapporteur
   not yet known. The cabinet will link the package's delivery to the European **Tech Creators Coalition (TCC)**.
 
+**Kamervragen answer — CADA acceleration zones in a deregulation Q&A** (Aanhangsel van de Handelingen
+**2026-2027, nr. 748**; answer by minister Herbert (EZK) to written questions **2026Z19353** of members
+**Brekelmans and Kisteman (VVD)**; received/published 24 November 2026) —
+[register](../sources/README.md#member-state-positions) ·
+[ah-1281744](https://zoek.officielebekendmakingen.nl/ah-1281744.html) ·
+[committed PDF](../sources/member-states/NL-KAMERVRAGEN-AH-748_antwoord-cloudcapaciteit-cada-versnellingszones_2026-11-24.pdf)
+
+An 81-page omnibus answer on scrapping/simplifying rules; **sub-question 26** ("Bureaucratie verlagen voor
+vergroten cloudcapaciteit", lead bewindspersoon: **Staatssecretaris Digitale Economie en Soevereiniteit**)
+is the only CADA-relevant item. The **VVD** questioners press the cabinet to be *"minder terughoudend"*
+(less reticent) about **CADA's datacenter acceleration zones**. The cabinet's answer **reaffirms and
+sharpens the BNC-fiche 4395 line** rather than moving it:
+
+- **Welcomes the objective:** sufficient cloud/datacentre capacity is "een randvoorwaarde … voor ons
+  toekomstig verdienvermogen en onze digitale open strategische autonomie", so the cabinet "verwelkomt
+  daarom de doelstelling van de Commissie om met de **Cloud and AI Development Act (CADA)** de uitrol van
+  datacentercapaciteit te versnellen".
+- **Keeps its reservations:** still "vragen over de **proportionaliteit en de vormgeving** van het
+  instrument, zoals nu voorgesteld in de CADA"; will push in negotiations for an instrument that
+  "procedures **daadwerkelijk versnelt**, aansluit op de **Nederlandse context** en **ruimte laat voor
+  bestaande structuren**" — the same "meer gerichte en evenredige uitwerking" stance as the fiche.
+- **New substantive argument (not in the fiche digest):** NL datacentre-capacity growth is now limited
+  "**voornamelijk door netcongestie, ruimtelijke schaarste en stikstof, en minder door regelgeving
+  alleen**"; an acceleration zone "heeft pas betekenis als daar ook **netcapaciteit en geschikte ruimte**
+  beschikbaar zijn". So the cabinet's practical point against embracing the zones is that regulation is
+  not the binding constraint in NL — consistent with the fiche's doubt about the designation duty for
+  Member States that already have functioning permitting.
+- **National follow-up:** the cabinet is working on a **national integrated approach for datacenters**,
+  on which the Kamer is to be informed "**dit najaar**" (autumn 2026) — a watch-item.
+
+No new EU procedural step; this is a national-position reaffirmation touching CADA's acceleration-zone /
+data-centre-capacity provisions (Arts on strategic projects / acceleration zones).
+**Tweede Kamer motions naming CADA (Telecomraad debate, 25 Nov 2026)** — two motions tabled by the lid
+**Van den Berg** (D.J. van den Berg) at the plenary debate following the Telecom Council, dossier
+**21501-33** (Raad voor Vervoer, Telecommunicatie en Energie); both **voorgesteld 25 Nov 2026**, published
+26 Nov; **vote pending** at the time of writing. These are single-member scrutiny motions instructing the
+government's **EU negotiating line** — not adopted Kamer instructions and distinct from the cabinet's own
+position (the CADA BNC-fiche, nr. 4395 above):
+- **Kamerstuk 21501-33, nr. 1265** ([kst-1282100](https://zoek.officielebekendmakingen.nl/kst-1282100.html))
+  — *"bij onderhandelingen over de CADA en de DNA bepleiten dat nieuwe verplichtingen aantoonbaar
+  aanvullend zijn"*. Noting that **CADA** and the **Digital Networks Act (DNA)** add new obligations
+  alongside existing rules (**NIS2, the Cybersecurity Act, the AVG/GDPR**) and that overlap can create
+  unnecessary admin burden especially for SMEs, it *"verzoekt de regering bij de onderhandelingen over de
+  CADA en de DNA te bepleiten dat nieuwe verplichtingen aantoonbaar aanvullend zijn op bestaande regels,
+  dat bedrijven bij overlappende meldplichten dezelfde gegevens waar mogelijk één keer kunnen aanleveren
+  en dat de administratieve en financiële gevolgen voor het mkb worden meegewogen"* — i.e. urges that any
+  new obligations be **demonstrably additional** to existing rules, with once-only data supply for
+  overlapping reporting duties and SME impact weighed. **Package-adjacent** (couples CADA with the DNA, a
+  separate file).
+- **Kamerstuk 21501-33, nr. 1264** ([kst-1282099](https://zoek.officielebekendmakingen.nl/kst-1282099.html))
+  — *"borgen dat Nederland zelf beslist of en waar het datacenterversnellingszones aanwijst"*. Noting that
+  CADA proposes a framework for **datacenter acceleration zones** (datacenterversnellingszones) and that
+  siting choices tie to national considerations on space, energy and water, it *"verzoekt de regering in
+  de Europese onderhandelingen te borgen dat Nederland zelf beslist óf en waar het
+  datacenterversnellingszones aanwijst en welke nationale ruimtelijke en maatschappelijke voorwaarden
+  daarbij gelden"* — i.e. urges the government to **safeguard that NL itself decides whether/where to
+  designate acceleration zones** and on what national conditions. Bears directly on CADA's
+  acceleration-zone mechanism and **reinforces the subsidiarity concern already in the CADA BNC-fiche**
+  (which contested the acceleration-zone designation duty and deadlines).
+
 **National context:**
 
 - The cabinet now has a State Secretary for Digital Economy and Sovereignty (W.J.M. Aerdts, EZ);
@@ -99,6 +159,19 @@ CADA and CAII**. Grondhouding: **competence positive**, **subsidiarity positive*
   DigiD, Belastingdienst, etc.; committee: [Digitale Zaken](https://www.tweedekamer.nl/kamerleden_en_commissies/commissies/diza)).
   A DiZa written consultation treating the CADA fiche (agenda item 1, alongside the Digital-Omnibus item)
   is scheduled for 29 Sep 2026, ahead of the informal Telecom Council of 12–13 Oct 2026.
+- **Tweede Kamer motion on binding EU datacentre environmental/energy standards** (Kamerstuk
+  **21501-33, nr. 1246**; members **Kostić** and **Teunissen**, Partij voor de Dieren; tabled 24 Sep 2026,
+  published 28 Sep 2026) — [kst-21501-33-1246](https://zoek.officielebekendmakingen.nl/kst-21501-33-1246.html).
+  Tabled in the **Telecomraad** dossier (21501-33), it *"verzoekt de regering om zich in Europees verband
+  in te zetten voor bindende normen voor de energie- en milieuprestaties van datacenters"* (water/energy
+  efficiency, renewable energy, water use) — i.e. asks the government to advocate at **EU level** for
+  **binding datacentre energy/environmental-performance standards**. **Adjacent to CADA's datacentre-
+  capacity/energy-efficiency dimension, but not a CADA-specific position:** the motion names neither CADA
+  nor any specific instrument, and binding datacentre *environmental-performance* standards sit closer to
+  the **Energy Efficiency Directive**'s datacentre regime than to CADA's capacity/sovereignty mechanism.
+  A **tabled opposition motion, not government policy — vote pending.** Signal to watch: if adopted, it
+  would push the NL government toward advocating binding EU environmental standards, sharpening the
+  sustainability angle already implicit in the CADA fiche's acceleration-zone concerns.
 - The annotated agenda for the formal Telecom Council of 9 June 2026 (Kamerstuk 21501-33) predates the
   package presentation and contains no CADA appraisal.
 
