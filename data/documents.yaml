@@ -121,33 +121,55 @@ documents:
       WP as lead. Future Presidency compromise texts on this file will appear as new ST numbers —
       watch this register stream.
 
+  - id: ST-14918-2026
+    title: "First Presidency compromise text on CADA, part 1 — Pillar 3 (Title IV, Articles 16–44, Annexes II and III) (ST 14918/26)"
+    body: Council
+    date: 2026-10-30
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf
+    local: sources/council/ST-14918-2026_first-presidency-compromise-title-iv_2026-10-30.pdf
+    access: public-via-register
+    notes: >-
+      101 pp. Prepared for the Working Party on Telecommunications and Information Society of 10
+      November 2026. A Presidency working text, not a Council position. Extracts:
+      extracts/council/ST-14918-2026_*.md.
+
+  - id: ST-15830-2026
+    title: "First Presidency compromise text on CADA, part 2 — Pillars 1 and 2, general and final provisions (Articles 1–15 and 45–48, Annex I) (ST 15830/26)"
+    body: Council
+    date: 2026-11-16
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/ST-15830-2026-INIT/en/pdf
+    local: sources/council/ST-15830-2026_first-presidency-compromise-pillars-1-2_2026-11-16.pdf
+    access: public-via-register
+    notes: >-
+      47 pp. Prepared for the Working Party on Telecommunications and Information Society of 24 November
+      2026. With ST 14918/26 it covers the whole proposal. A Presidency working text, not a Council
+      position. Extracts: extracts/council/ST-15830-2026_*.md.
+
   - id: ST-15300-2026
-    title: "Presidency progress report on the CADA proposal (to COREPER, for submission to the TTE Council of 1 December 2026)"
+    title: "Presidency progress report on the CADA proposal, to Coreper (ST 15300/26)"
     body: Council
     date: 2026-11-13
     limite: false
     url: https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf
     local: sources/council/ST-15300-2026_progress-report_2026-11-13.pdf
     notes: >-
-      Irish Presidency progress report (NOTE from Presidency to COREPER; TELECOM 523, CYBER 442,
-      MI 1115, COMPET 1293, IA 285, CODEC 2046), submitted to the TTE (Telecommunications) Council
-      of 1 December 2026, which took note of it. Not a compromise text — a state-of-play report, but
-      it records the first authoritative account of Council progress: after a completed first
-      read-through (WP Telecom on 7 Jul, 8 Sep, 22 Sep, 29 Sep 2026) and two online workshops (21 Sep,
-      5 Oct), the Presidency drafted the FIRST Council compromise proposal in two parts — Pillar 3
-      (Autonomy; Title IV / Arts 16-44 + Annexes II-III) presented in WP Telecom on 10 Nov 2026, and
-      Pillars 1 & 2 plus general/final provisions (Arts 1-15, 44-48 + Annex I) on 24 Nov 2026 —
-      completing the entire first compromise; a second compromise text starts in December 2026 (Pillar
-      3 first). §9-10 summarise the Presidency's main changes (e.g. Union-assurance-level recognition
-      redrafted; risk-assessment Commission override replaced by recommendations answerable within 3
-      months; migration period 12 -> 18 months; data-centre acceleration-zone designation deadline 6 ->
-      12 months; public-procurement scope extended to Directive 2014/25/EU contracting entities; date of
-      application 12 -> 18 months). The report does NOT carry a public ST number for the compromise text
-      itself. Also records (as Council-confirmed facts): EP joint lead committees IMCO + ITRE, co-
-      rapporteurs Diego SOLIER (ECR, ES / ITRE) and Reinier VAN LANSCHOT (Greens/EFA, NL / IMCO), JURI
-      opinion (Sergey LAGODINSKY) and LIBE opinion (Kristian VIGENIN), EP position planned 27 Apr 2027;
-      EESC opinion delivered 23 Sep 2026 (SEC 1043/2026); CoR to opine by its 2-3 Dec 2026 plenary; EDPS
-      Opinion 14/2026 of 29 Jul 2026. Fetched from the Council register via the shared WAF fetcher.
+      State of play, not a compromise text. Lists the working party meetings and workshops, the main
+      changes in the first compromise text (paragraphs 9 and 10), the advisory opinions, and the
+      Parliament planning (position planned for 27 April 2027). The version for the Council is ST
+      16007/26.
+
+  - id: ST-16007-2026
+    title: "Presidency progress report on the CADA proposal, to the Council (ST 16007/26)"
+    body: Council
+    date: 2026-11-26
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf
+    local: sources/council/ST-16007-2026_progress-report-council_2026-11-26.pdf
+    notes: >-
+      10 pp. For the TTE (Telecommunications) Council of 1 December 2026, which took note of it.
+      Explains the changes in ST 14918/26 and ST 15830/26 and lists the open issues per pillar.
 
   - id: OEIL-2026-0138
     title: "Procedure file 2026/0138(COD) — Cloud and AI Development Act"
@@ -156,11 +178,85 @@ documents:
     limite: false
     url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138(COD)
     notes: >-
-      Parliament procedure file — link-only, no committed file. Joint committee procedure: IMCO and
-      ITRE are joint lead committees with co-rapporteurs Diego SOLIER (ECR, ES / ITRE) and Reinier VAN
-      LANSCHOT (Greens/EFA, NL / IMCO); JURI and LIBE give opinions (rapporteurs Sergey LAGODINSKY and
-      Kristian VIGENIN). EP plans to adopt its position on 27 Apr 2027 (as recorded in ST 15300/26,
-      13 Nov 2026).
+      Parliament procedure file — link-only. Joint committee procedure (Rule 59): ITRE (rapporteur Diego
+      Solier, ECR) and IMCO (rapporteur Reinier van Lanschot, Greens/EFA); joint committee reference
+      CJ18. Opinions JURI (Sergey Lagodinsky, Greens/EFA) and LIBE (Kristian Vigenin, S&D); BUDG gives
+      none. Referral announced 17 September 2026.
+
+  - id: CJ18-PR-797430
+    title: "ITRE–IMCO joint draft report on CADA — rapporteurs Diego Solier and Reinier van Lanschot (PE797.430v02-00)"
+    body: Parliament
+    date: 2026-11-17
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.pdf
+    local: sources/parliament/CJ18-PR-797430_solier-van-lanschot-draft-report_2026-11-17.pdf
+    notes: >-
+      221 pp, amendments 1–366. The rapporteurs' proposal, not a committee or Parliament position.
+      Deadline for further amendments: 10 December 2026. Extract:
+      extracts/parliament/CJ18-PR-797430_joint-itre-imco-draft-report.md.
+
+  - id: JURI-PA-796306
+    title: "JURI draft opinion on CADA — rapporteur Sergey Lagodinsky (PE796.306v01-00)"
+    body: Parliament
+    date: 2026-10-08
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-PA-796306_EN.pdf
+    local: sources/parliament/JURI-PA-796306_lagodinsky-draft-opinion_2026-10-08.pdf
+    notes: >-
+      Amendments 1–231. Not adopted. Extract: extracts/parliament/JURI-PA-796306_draft-opinion.md.
+
+  - id: JURI-AM-797685
+    title: "JURI amendments 232–567 to the draft opinion (PE797.685v01-00)"
+    body: Parliament
+    date: 2026-11-12
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-AM-797685_EN.pdf
+    local: sources/parliament/JURI-AM-797685_amendments-232-567-draft-opinion_2026-11-12.pdf
+    notes: >-
+      336 amendments. Extract: extracts/parliament/JURI-AM-797685_amendments-232-567.md.
+
+  - id: JURI-AM-797686
+    title: "JURI amendments 568–903 to the draft opinion (PE797.686v01-00)"
+    body: Parliament
+    date: 2026-11-12
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/JURI-AM-797686_EN.pdf
+    local: sources/parliament/JURI-AM-797686_amendments-568-903-draft-opinion_2026-11-12.pdf
+    notes: >-
+      336 amendments. Extract: extracts/parliament/JURI-AM-797686_amendments-568-903.md.
+
+  - id: LIBE-PA-796307
+    title: "LIBE draft opinion on CADA — rapporteur Kristian Vigenin (PE796.307v01-00)"
+    body: Parliament
+    date: 2026-11-23
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/LIBE-PA-796307_EN.pdf
+    local: sources/parliament/LIBE-PA-796307_vigenin-draft-opinion_2026-11-23.pdf
+    notes: >-
+      Amendments 1–108. Not adopted. Deadline for further amendments: 11 December 2026. Extract:
+      extracts/parliament/LIBE-PA-796307_draft-opinion.md.
+
+  - id: IMCO-TIMETABLE-2026-11
+    title: "IMCO timetable of ongoing legislative files, November 2026"
+    body: Parliament
+    date: 2026-11-01
+    limite: false
+    url: https://www.europarl.europa.eu/telastatic/cmsdata/313474/November_2026.pdf
+    access: cite-only
+    notes: >-
+      Link-only. CADA: joint vote planned for 15–16 March 2027 (date to be confirmed), plenary 12–15
+      April 2027. Day of publication not stated; the first of the month is used.
+
+  - id: EPRS-BRI-2026-797046
+    title: "EPRS briefing — Cloud and AI development act (EU Legislation in Progress, PE 797.046)"
+    body: Parliament
+    date: 2026-11-01
+    limite: false
+    url: https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2026)797046
+    access: cite-only
+    notes: >-
+      Link-only (15 MB). Describes the proposal as tabled and the points of view on it. Published
+      November 2026; the first of the month is used.
 
   - id: EPRS-BRI-2025-779251
     title: "EPRS briefing — 'EU cloud and AI development act' (Commission initiative in preparation)"
@@ -270,6 +366,32 @@ documents:
       side" — the silent erosion of human/institutional capability to operate without the deployed
       systems — in the Art 29 monitoring/risk assessments. EN text committed under sources/advisory/
       (fetched from the EESC public document API). Digest: docs/advisory/EESC-INT-1126.md.
+
+  - id: EDPS-OPINION-14-2026
+    title: "EDPS Opinion 14/2026 on the Cloud and AI Development Act"
+    body: EDPS
+    date: 2026-07-29
+    limite: false
+    url: https://www.edps.europa.eu/system/files/2026-07/26-07-29_opinion_14_on_the_proposal_for_a_regulation_establishing_a_framework_of_measures_for_strengthening_europes_cloud_and_ai_ecosystem_cloud_and_ai_development_act_en.pdf
+    local: sources/edpb-edps/EDPS-OPINION-14-2026_cloud-and-ai-development-act_2026-07-29.pdf
+    notes: >-
+      Supports the objectives; asks for a clear relation between the assurance framework and EU data
+      protection law: Annexes II and III, Chapter V GDPR, and Article 18 against adequacy decisions.
+      Also circulated in the Council as WK 13042/2026.
+
+  - id: CDR-2441-2026
+    title: "European Committee of the Regions opinion on CADA (CDR 2441/2026)"
+    body: CoR
+    date: 2026-12-03
+    limite: false
+    url: https://www.cor.europa.eu/en/our-work/opinions/cdr-2441-2026
+    local: sources/advisory/ST-16891-2026_cor-opinion-transmission_2026-12-04.pdf
+    notes: >-
+      Adopted at the plenary session of 2–3 December 2026; rapporteur-general René Jansen (NL/EA). The
+      committed file is the Council transmission ST 16891/26 of 4 December 2026. Its cover note speaks
+      of the adopted opinion, but the annex is labelled draft opinion (COR-2026-02441-00-00-PAC-TRA), so
+      plenary changes may be missing.
+
   - id: NL-KAMERVRAGEN-AH-748
     title: "NL Kamervragen answer — deregulation (\"regels\"), incl. Q26 on CADA datacenter acceleration zones (Aanhangsel 2026-2027 nr. 748)"
     body: Netherlands
