@@ -225,12 +225,21 @@ watchlist:
       label: "NLdigital — news"
       url: "https://www.nldigital.nl/nieuws/"
       affects: [docs/stakeholders.md]
-    T2-04:
+    # T2-04 — RETIRED 2026-12-28, ID not to be reused.
+    #   INSIGHT EU MONITORING RSS (ieu-monitoring.com). The site refuses automated readers: robots.txt disallows
+    #   the feed, and the block page says bots and aggregators need a commercial licence. That is the owner's
+    #   choice, not an outage, so the source is removed rather than worked around (same decision as Chips T2-03).
+    #   IEU article links already cited in TIMELINE.md, docs/triage/ and data/documents.yaml stay.
+    T2-05:
       tier: T2
       kind: stakeholder
-      label: "INSIGHT EU MONITORING — RSS"
-      url: "https://ieu-monitoring.com/feed"
+      label: "Eunews — EU institutional news RSS (English)"
+      url: "https://www.eunews.it/en/feed/"
       affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-      notes: "Workaround for Consilium's browser-check bot-block: mirrors Council meeting outcomes/main results (e.g. the 9 June 2026 TTE Telecom Council). Filter on CADA / Telecom Council / tech sovereignty keywords. URL must have NO trailing slash: /feed/ is Cloudflare/Wordfence-blocked (503, later 403 'Just a moment...'), while /feed serves the RSS (200, application/rss+xml) to a plain curl and is the endpoint the feed itself advertises as atom:link rel=self. The 10-failure auto-pause of 2026-07-31 was this trailing slash, not an outage (same root cause as digital-omnibus issue #118)."
+      notes: >-
+        Replaces T2-04 as a signal for Council meetings, because consilium.europa.eu blocks plain downloads.
+        Check the FILE NUMBER, not only the topic: coverage often merges the two halves of the tech
+        sovereignty package, and Chips Act 2.0 (2026/0139) is out of scope here. Secondary source: use it to
+        spot a step, then confirm on an official source. Never take operative text from it.
     # --- Tier 3: social ------------------------------------------------------
     # none yet
