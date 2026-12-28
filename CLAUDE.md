@@ -33,7 +33,8 @@ The repo deliberately separates three layers so links stay stable as the file ev
 structured identically so `git diff` between versions is meaningful. The slices in each set are listed
 in [`tracker.yaml`](tracker.yaml) (`extract_slices`) — for this file they follow COM(2026) 502's own
 Title/Chapter groupings (`_general-provisions-art1-2` … `_recitals`). The **Commission baseline is
-transcribed** (10 files, anchors `article-N`/`recital-N`); no Council compromise text exists yet.
+transcribed** (10 files, anchors `article-N`/`recital-N`); the first Council
+compromise is transcribed as two documents: `ST-14918-2026` (Pillar 3) and `ST-15830-2026` (the rest).
 `extracts/parliament/` holds **EP committee texts** (draft opinions, draft reports, tabled amendments),
 **one file per committee document** (`<CMTE>-PA-<number>_draft-opinion.md`, …). These are *not*
 consolidated like the Council texts — they are discrete numbered amendments in two-column tables,

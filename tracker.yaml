@@ -66,12 +66,10 @@ extract_slices:
 # OLP actor skeleton for STATUS.md "Where each institution stands".
 co_legislators:
   council:
-    config: "Telecom Working Party (verify against ST 10104/26 cover note routing: TELECOM/CYBER/MI/COMPET/CODEC)"
+    config: "Working Party on Telecommunications and Information Society (compromise texts ST 14918/26 and ST 15830/26)"
   parliament:
-    committees_responsible: []            # not yet appointed; OEIL flags a Rule 59 JOINT committee
-                                          # (2-3 co-leads, one rapporteur each) — ITRE the strongest
-                                          # candidate, partner committee unnamed (verify at referral)
-    committees_opinion: []
+    committees_responsible: ["ITRE", "IMCO"]   # joint committee CJ18 (Rules 58 and 59); rapporteurs Solier (ECR, ITRE) and Van Lanschot (Greens/EFA, IMCO); draft report PE797.430 (17 Nov 2026)
+    committees_opinion: ["JURI", "LIBE"]     # BUDG gives no opinion
 
 # Advisory bodies that must be / have been consulted (drives the STATUS advisory table).
 advisory_bodies: ["EESC", "CoR"]
@@ -128,13 +126,9 @@ watchlist:
       url: "https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada"
       document_id: COM-2026-502
       affects: [extracts/commission/, sources/, STATUS.md]
-    T1-07:
-      tier: T1
-      kind: institutional
-      label: "EP Legislative Train — Cloud and AI Development Act"
-      url: "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-cloud-and-ai-development-act"
-      affects: [STATUS.md, TIMELINE.md, docs/institutional-positions.md]
-      notes: "Watch for committee referral + rapporteur appointment (ITRE expected)."
+    # T1-07 — RETIRED 2026-12-28 (EP Legislative Train), ID not to be reused. The page is behind the
+    #   EP bot wall, its body differs on every fetch, and the
+    #   procedure itself is followed through Oeil (T1-01).
     T1-08:
       tier: T1
       kind: institutional
@@ -147,7 +141,7 @@ watchlist:
       label: "Officiële bekendmakingen — dossier 22112 (BNC-fiches; NL government position on new Commission proposals)"
       url: "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(w.dossiernummer==%2222112%22)&svel=Publicatiedatum&svol=Aflopend"
       affects: [docs/member-state-positions.md, STATUS.md, TIMELINE.md]
-      notes: "CADA BNC-fiche landed 26 Jun 2026 (22112 nr. 4395, registered NL-BNC-FICHE-22112-4395); still watch for the Chips Act 2.0 fiche. Switched 2026-07-08 from the /dossier/22112 HTML page (server-side 500 for all clients) to the RSS query endpoint."
+      notes: "CADA BNC-fiche landed 26 Jun 2026 (22112 nr. 4395, registered NL-BNC-FICHE-22112-4395). Switched 2026-07-08 from the /dossier/22112 HTML page (server-side 500 for all clients) to the RSS query endpoint."
     T1-10:
       tier: T1
       kind: institutional
@@ -176,17 +170,36 @@ watchlist:
     T1-13:
       tier: T1
       kind: institutional
-      label: "EP ITRE committee — latest documents (draft opinions/reports, tabled amendments)"
-      url: "https://www.europarl.europa.eu/committees/en/itre/documents/latest-documents"
+      label: "EP ITRE committee — latest documents on the Cloud and AI Development Act"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=ITRE"
       affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
       notes: >-
-        ITRE is the EXPECTED lead committee, but this file is PRE-REFERRAL — no committee referral or
-        rapporteur has been assigned yet, so watch for the referral + rapporteur appointment first.
-        Before integrating any hit, confirm the document concerns THIS file (2026/0138), not the
-        keep-apart sibling Chips Act 2.0 (2026/0139), which ITRE also handles. doceo bot-blocks the
-        operative text (HTTP 202 / AWS-WAF) to non-browser clients — confirm existence/metadata here
-        but obtain the PDF via a browser download or non-WAF mirror. Hand a confirmed committee text to
-        the resolve-tracker-issue `parliament-text` playbook (-> transcribe-parliament-extract).
+        ITRE: joint lead committee with IMCO (co-rapporteur Solier; joint committee CJ18). Poll with ~/law-tracker/lib/ep_committee_docs.py ITRE --match-title '(?i)cloud and ai development act';
+        compare each pe_ref with seen_refs. The joint draft report is listed under both ITRE and IMCO; the listing for `CJ18` itself is not usable (it returns unrelated files). A document already in data/documents.yaml is not a hit.
+        Check that a hit concerns 2026/0138 (COD) and not Chips Act 2.0 (2026/0139). The listing gives metadata only:
+        fetch the PDF with ~/law-tracker/lib/fetch_blocked_doc.py, then use the `parliament-text`
+        playbook of resolve-tracker-issue.
+    T1-14:
+      tier: T1
+      kind: institutional
+      label: "EP IMCO committee — latest documents on the Cloud and AI Development Act"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=IMCO"
+      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
+      notes: "IMCO: joint lead committee with ITRE (co-rapporteur Van Lanschot; joint committee CJ18). Same method as T1-13."
+    T1-15:
+      tier: T1
+      kind: institutional
+      label: "EP JURI committee — latest documents on the Cloud and AI Development Act"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=JURI"
+      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
+      notes: "JURI: opinion committee (rapporteur Lagodinsky). Same method as T1-13."
+    T1-16:
+      tier: T1
+      kind: institutional
+      label: "EP LIBE committee — latest documents on the Cloud and AI Development Act"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=LIBE"
+      affects: [extracts/parliament/, docs/provisions/, docs/institutional-positions.md, STATUS.md, TIMELINE.md, data/positions.csv]
+      notes: "LIBE: opinion committee (rapporteur Vigenin). Same method as T1-13."
     # --- Tier 2: stakeholder / analysis -------------------------------------
     T2-01:
       tier: T2
