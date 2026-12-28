@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 114 and 173(3) TFEU |
 | **OLP stage** | 1st reading — **proposal tabled**; Council in working-party examination (Telecom WP; deliberations 16 Jun and 7 Jul 2026), Parliament **referred to committee 17 Sep 2026** under the **joint committee procedure** (EP Rule 59) — joint **ITRE + IMCO**, rapporteurs **Solier (ECR, ITRE)** and **Van Lanschot (Greens/EFA, IMCO)**; awaiting committees' decision; **no general approach, no trilogue** |
 | **Latest text** | The Commission proposal itself — **COM(2026) 502 final** (3 June 2026) · [register](sources/README.md) (no compromise text exists yet) |
-| **As of** | **2 October 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); substance reflects the operative text of
@@ -28,7 +28,7 @@ co-legislator position of any kind exists yet.
 
 ### European Commission — proposer
 - **Stage:** Proposal adopted and transmitted to both co-legislators (3 June 2026)
-- **Latest act:** COM(2026) 502 final + annexes + SWD(2026) 502/503 — [digest](docs/commission-proposal.md) · [library page](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada)
+- **Latest act:** COM(2026) 502 final + annexes + SWD(2026) 502/503 — [digest](docs/commission-proposal.md) · [library page](https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada). The external supporting study underpinning the impact assessment (SWD(2026) 502) was published 11 Aug 2026 ([evidence base](docs/commission-proposal.md) · [library](https://digital-strategy.ec.europa.eu/en/library/study-cloud-and-ai-development-eu)) — background, no procedural step
 - **Owner:** DG CNECT; political leads President von der Leyen and EVP Virkkunen ("we want to be sure nobody has a kill switch")
 - **Position:** Defends a standalone regulation: EU Cloud Sovereignty Framework with four assurance levels, tripling of EU data-centre capacity in 5–7 years (~€200bn mostly private investment), acceleration zones, an EuroCloud Federation, common procurement and an open-source-first rule — [fault lines](docs/fault-lines.md)
 - **Next:** Call for AI Gigafactories expected July 2026; consultation with Member States/EIB Group on "European equity capacity at scale"
@@ -51,7 +51,7 @@ co-legislator position of any kind exists yet.
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EESC** | Opinion in preparation (INT/1126) — rapporteur **Miroslav HAJNOŠ** (Workers/GR II, SK), INT section; [opinion page](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act) | Not yet adopted — plenary 608 (23–24 Sep 2026) |
+| **EESC** | **Opinion adopted 23 Sep 2026** (INT/1126; rapporteur **Miroslav HAJNOŠ**, Workers/GR II, SK, INT section) — [digest](docs/advisory/EESC-INT-1126.md) · [opinion page](https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act) | Adopted at plenary 608, vote **212/0/3**: welcomes CADA's aims **but requires targeted revisions** — secure financing (protect in the next MFF; mobilise EIB + institutional capital), condition Art 10 acceleration zones on a social + environmental impact assessment, meaningful social-partner/civil-society consultation on Art 7 strategies, a **shared** 25% SME procurement requirement (Art 33), weight for the Art 32 "Union added value" criterion, and cover the capability-**erosion** "absorption side" in Art 29 monitoring |
 | **CoR** | Mandatory consultee (cited in the preamble); no opinion scheduled yet | — |
 | **Member States** | **NL BNC-fiche on CADA** (26 Jun 2026, published 2 Jul — Kamerstuk 22112, nr. 4395) + **NL BNC-fiche on the umbrella Tech Sovereignty Communication incl. Open Source Strategy** (COM(2026) 503; 10 Jul 2026, published 22 Jul — Kamerstuk 22112, nr. 4406) — [register](sources/README.md#member-state-positions); earlier: NL non-paper "An Integrated Approach for the EU Tech Sovereignty Package" (17 Apr 2026, supporting earlier DE + DK non-papers on CADA) | NL formal position: subsidiarity positive, **proportionality "positief met kanttekeningen"** — welcomes compute/sovereignty aims but contests the acceleration-zone designation duty + deadlines, the missing geographic-spread mechanism, the central-information-point constraints and the Commission override of national cloud assurance levels; wants a "meer gerichte en evenredige uitwerking". On the umbrella Communication: broadly supportive and positive on the **open-source-first** strategy (Art 41), but flags the **AI value-chain gap** (no instrument develops AI models/software) and will seek clarification on the open-source-first principle's scope — [`docs/member-state-positions.md`](docs/member-state-positions.md#netherlands) |
 
@@ -61,7 +61,7 @@ co-legislator position of any kind exists yet.
 - [x] **EP committee referral + joint-committee composition** — *referral announced 17 Sep 2026*: joint **ITRE + IMCO** (Rule 59, one rapporteur each), rapporteurs **Solier (ECR, ITRE)** and **Van Lanschot (Greens/EFA, IMCO)**; JURI + LIBE for opinion — [triage](docs/triage/2026-10-02-issue-57.md). **Now watch:** the committees' decision and the first **draft report(s)** / JURI-LIBE draft opinions
 - [ ] **Commission call for AI Gigafactories** (announced for July 2026)
 - [ ] **First Presidency compromise text** in the Council (Irish Presidency, H2 2026) — would trigger the first `extracts/council/` version
-- [ ] **EESC opinion** on CADA (INT/1126; rapporteur Hajnoš) — plenary 608, 23–24 Sep 2026
+- [x] **EESC opinion** on CADA (INT/1126; rapporteur Hajnoš) — **adopted 23 Sep 2026** at plenary 608 (vote 212/0/3); [digest](docs/advisory/EESC-INT-1126.md)
 - [ ] Indicative political-agreement window **~Q4 2027** per the Joint Roadmap "One Europe, One Market" — political planning, not a legal deadline
 - [ ] Watch-item: the **assurance-level criteria (Annex II / Arts 16–28)** — analyses expect pressure in negotiation from Member States with established hyperscaler relationships
 
