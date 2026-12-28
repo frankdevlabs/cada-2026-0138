@@ -37,6 +37,13 @@ documents:
       Titles; legal bases Art 114 + 173(3) TFEU; Text with EEA relevance. Standalone regulation —
       amends/repeals nothing. Accompanied by SWD(2026) 502 (impact assessment, 2 parts) and
       SWD(2026) 503 (executive summary). Annexes 1–3 committed separately.
+      The authoritative EUR-Lex/Cellar notice (CELEX 52026PC0502) was fully populated by
+      2026-09-16: it now carries the formal procedure event `ADP_PROPLEG_byCOM` of 3 Jun 2026
+      (proposal adopted and transmitted to Parliament and Council — flags TRANS/PARL + TRANS/CONS),
+      all official-language expressions, and EuroVoc descriptors (technological independence,
+      ecosystem, innovation, provision of services, artificial intelligence, competitiveness,
+      computer centre, EU initiative, public sector) — confirming, not changing, the recorded
+      3 Jun 2026 adoption/transmission (see TIMELINE 2026-06-03).
 
   - id: SWD-2026-502
     title: "Impact assessment report accompanying the CADA proposal (Parts 1 and 2)"
@@ -57,6 +64,25 @@ documents:
     limite: false
     url: https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada
     local: sources/commission/SWD-2026-503_impact-assessment-summary_2026-06-03.pdf
+
+  - id: STUDY-CLOUD-AI-2026
+    title: "Study on Cloud and AI Development in the EU (external supporting study for the CADA impact assessment)"
+    body: Commission
+    date: 2026-08-11
+    limite: false
+    access: cite-only
+    url: https://digital-strategy.ec.europa.eu/en/library/study-cloud-and-ai-development-eu
+    lead_source: "Surfaced via INSIGHT EU MONITORING — RSS (T2-04), item 14 Aug 2026: https://ieu-monitoring.com/editorial/eu-commission-study-maps-cloud-and-ai-capacity-gaps-and-foreign-dependencies/1247608/"
+    notes: >-
+      External supporting study commissioned by the Commission in 2024 (contractors: Technopolis,
+      Wavestone, STL Partners, Kappa Research, Timelex, Open Forum Europe); published on the Commission
+      library page 11 Aug 2026. The empirical evidence base whose findings informed the CADA impact
+      assessment SWD(2026) 502 (already registered) — background, not an operative or position text, so
+      cite-only (no file committed). Maps EU cloud/AI capacity gaps, the geographically concentrated
+      availability of compute within the EU, and dependence on non-European suppliers; assesses a
+      baseline plus three policy-option sets via a monetised cost-benefit analysis and multi-criteria
+      decision analysis. Downloads: full study https://data.europa.eu/doi/10.2759/9828163 · executive
+      summary https://data.europa.eu/doi/10.2759/0266190
 
   - id: ROADMAP-2026-04-23
     title: "Joint Roadmap 'One Europe, One Market' (EP / Council / Commission)"
@@ -184,3 +210,32 @@ documents:
       so CADA + CAII together cover the whole AI tech stack. Defers its precise position on the Data
       Centre Acceleration Zones (and Semiconductor Regions of Excellence) to the separate CADA/CAII
       fiches. Summary in docs/member-state-positions.md.
+
+  - id: EESC-INT-1126
+    title: "EESC opinion — Cloud and AI Development Act (INT/1126-EESC-2026-01043-00-00-AC-TRA)"
+    body: EESC
+    date: 2026-09-23
+    limite: false
+    url: https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/cloud-and-ai-development-act
+    local: sources/advisory/EESC-INT-1126_opinion_2026-09-23.docx
+    notes: >-
+      Mandatory EESC opinion on COM(2026) 502 final – 2026/0138 (COD). Reference
+      INT/1126-EESC-2026-01043-00-00-AC-TRA; rapporteur Miroslav HAJNOŠ (Workers/GR II, SK),
+      advisor Pavlina Pavlova; INT section (Single Market, Production and Consumption). Referred
+      by the European Parliament 24 Jun 2026 and the Council 18 Sep 2026; legal basis Arts 114 +
+      173(3) TFEU. Adopted in section 8 Sep 2026, adopted at plenary session 608 on 23 Sep 2026,
+      vote 212/0/3. Welcomes CADA's objective but requires targeted revisions: secure the financing
+      (protect cloud/AI infrastructure in the next MFF; consolidated EU-financing overview before
+      the Art 7 national-strategy deadline; mobilise EIB + institutional/private capital as an
+      investment class), meaningful social-partner/civil-society/consumer consultation on Art 7
+      strategies, a social + environmental impact assessment condition on Art 10 acceleration-zone
+      designation (health, employment, energy, water) with a time-limited public consultation and
+      local-community compensation, a strict 6-month network-connection-capacity indication duty and
+      a check that EU electricity generation can match the tripling target, significant weight for
+      the Art 32 "Union added value" criterion, a European sustainable cloud/AI certification to
+      complement Art 11 sustainability indicators, turning the indicative 25% SME procurement
+      objective under Art 33 into a shared requirement, co-designing the cloud/AI skills curriculum
+      with social partners (with targeted measures for young people), and covering the "absorption
+      side" — the silent erosion of human/institutional capability to operate without the deployed
+      systems — in the Art 29 monitoring/risk assessments. EN text committed under sources/advisory/
+      (fetched from the EESC public document API). Digest: docs/advisory/EESC-INT-1126.md.
