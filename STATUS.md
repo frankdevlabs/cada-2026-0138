@@ -7,7 +7,7 @@
 | **Legal bases** | Articles 114 and 173(3) TFEU |
 | **OLP stage** | **First reading, committee and working-party stage.** No general approach, no committee vote, no trilogue |
 | **Latest text** | **Council first compromise text**, in two parts: ST 14918/26 (30 October 2026, Arts 16–44, Annexes II–III) and ST 15830/26 (16 November 2026, Arts 1–15 and 45–48, Annex I) — [extracts](extracts/council/) · [register](sources/README.md#council) |
-| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **29 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). Procedure is sourced from
 > [`sources/`](sources/) + [`TIMELINE.md`](TIMELINE.md); Council substance from the Presidency compromise text in
